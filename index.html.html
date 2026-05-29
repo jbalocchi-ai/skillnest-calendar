@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Skillnest · Calendario de Eventos 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--sk-blue:#08ABE2;--sk-blue-soft:#5BC5EC;--sk-blue-deep:#0689B6;--sk-black:#161719;--sk-black-soft:#2A2C30;--sk-white:#FFFFFF;--sk-gray-light:#F4F6F8;--sk-gray:#E5E8EB;--sk-gray-mid:#8A9099;--sk-gray-dark:#4A5058;--crit:#E53935;--med:#FB8C00;--low:#43A047;--success:#2E7D32}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Raleway',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--sk-gray-light);color:var(--sk-black);min-height:100vh;font-weight:400;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1500px;margin:0 auto;padding:0 24px 64px}
+.hero{background:var(--sk-black);color:var(--sk-white);padding:48px 24px 56px;margin-bottom:32px;position:relative;overflow:hidden}
+.hero-inner{max-width:1500px;margin:0 auto;position:relative;z-index:2}
+.bars-deco{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:380px;height:320px;z-index:1;opacity:.85}
+.bars-deco .bar{position:absolute;height:28px;background:var(--sk-blue);border-radius:14px}
+.bars-deco .bar:nth-child(1){width:180px;top:20px;right:60px}
+.bars-deco .bar:nth-child(2){width:260px;top:80px;right:0}
+.bars-deco .bar:nth-child(3){width:220px;top:140px;right:40px}
+.bars-deco .bar:nth-child(4){width:300px;top:200px;right:20px}
+.bars-deco .bar.outline{background:transparent;border:2px solid rgba(255,255,255,.15)}
+.bars-deco .bar:nth-child(5){width:180px;top:260px;right:80px}
+.brand-row{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.iso{width:48px;height:48px;flex-shrink:0}
+.iso rect{fill:var(--sk-blue)}
+.brand-name{font-weight:700;font-size:28px;letter-spacing:-.01em;color:var(--sk-white)}
+.tagline{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--sk-gray-mid);font-weight:600;margin-top:2px}
+.tagline span{color:var(--sk-blue);font-weight:700}
+h1{font-weight:800;font-size:clamp(36px,5.5vw,64px);line-height:1.02;letter-spacing:-.025em;max-width:900px}
+h1 .accent{color:var(--sk-blue)}
+.tabs{display:flex;gap:4px;margin-bottom:24px;border-bottom:2px solid var(--sk-gray);flex-wrap:wrap}
+.tab{background:transparent;border:none;padding:14px 28px;font-family:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;color:var(--sk-gray-dark);border-bottom:3px solid transparent;transition:all .2s;font-weight:700;margin-bottom:-2px}
+.tab:hover{color:var(--sk-black)}
+.tab.active{color:var(--sk-blue);border-bottom-color:var(--sk-blue)}
+.tab-count{display:inline-block;margin-left:6px;background:var(--sk-blue);color:#fff;padding:1px 7px;border-radius:10px;font-size:10px;font-weight:800}
+.tab-count.warning{background:var(--med)}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:20px;padding:16px 20px;background:var(--sk-white);border-left:4px solid var(--sk-blue);box-shadow:0 1px 3px rgba(22,23,25,.05)}
+.filter-group{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filter-group label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sk-gray-dark);font-weight:700}
+.filter-group select,.filter-group input{font-family:inherit;font-size:13px;padding:7px 10px;border:1px solid var(--sk-gray);background:var(--sk-white);color:var(--sk-black);border-radius:4px;font-weight:500;transition:border-color .15s}
+.filter-group select:focus,.filter-group input:focus{outline:none;border-color:var(--sk-blue)}
+.action-group{display:flex;gap:8px;flex-wrap:wrap}
+.btn{background:var(--sk-black);color:var(--sk-white);border:1px solid var(--sk-black);padding:9px 16px;font-family:inherit;font-size:12px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-weight:700;border-radius:4px;transition:all .15s}
+.btn:hover{background:var(--sk-blue);border-color:var(--sk-blue);transform:translateY(-1px);box-shadow:0 4px 12px rgba(8,171,226,.3)}
+.btn.primary{background:var(--sk-blue);border-color:var(--sk-blue)}
+.btn.primary:hover{background:var(--sk-blue-deep);border-color:var(--sk-blue-deep)}
+.btn.success{background:var(--success);border-color:var(--success)}
+.btn.success:hover{background:#1B5E20;border-color:#1B5E20;box-shadow:0 4px 12px rgba(46,125,50,.3)}
+.btn.ghost{background:var(--sk-white);color:var(--sk-black);border-color:var(--sk-gray)}
+.btn.ghost:hover{background:var(--sk-black);color:var(--sk-white);border-color:var(--sk-black)}
+.btn.danger:hover{background:var(--crit);border-color:var(--crit);box-shadow:0 4px 12px rgba(229,57,53,.3)}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.btn:disabled:hover{background:var(--sk-black);border-color:var(--sk-black);transform:none;box-shadow:none}
+.table-section,.timeline-section,.directory-section{display:none}
+.table-section.active,.timeline-section.active,.directory-section.active{display:block}
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}
+.stat{background:var(--sk-white);padding:20px;position:relative;border-radius:8px;box-shadow:0 1px 3px rgba(22,23,25,.05);overflow:hidden}
+.stat::before{content:'';position:absolute;top:0;left:0;width:6px;height:100%;background:var(--sk-blue);border-radius:3px 0 0 3px}
+.stat.alert::before{background:var(--med)}
+.stat.success::before{background:var(--success)}
+.stat-label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sk-gray-dark);margin-bottom:8px;font-weight:700}
+.stat-value{font-size:36px;font-weight:800;color:var(--sk-black);line-height:1;letter-spacing:-.02em}
+.table-wrap{background:var(--sk-white);border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(22,23,25,.05)}
+table{width:100%;border-collapse:collapse;background:var(--sk-white);font-size:13px}
+thead{background:var(--sk-black);color:var(--sk-white)}
+th{text-align:left;padding:14px 12px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;border-right:1px solid var(--sk-black-soft);white-space:nowrap}
+th:last-child{border-right:none}
+tbody tr{border-bottom:1px solid var(--sk-gray);transition:background .15s}
+tbody tr:nth-child(even){background:var(--sk-gray-light)}
+tbody tr:hover{background:rgba(8,171,226,.06)}
+td{padding:12px;vertical-align:top;line-height:1.5}
+.editable-cell{display:block;min-height:20px;padding:2px 4px;border-radius:3px;transition:background .15s,outline .15s}
+.editable-cell:focus{outline:2px solid var(--sk-blue);background:rgba(8,171,226,.05)}
+.editable-cell:hover:not(:focus){background:rgba(8,171,226,.04)}
+.priority-badge{display:inline-block;padding:4px 10px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#fff;border-radius:12px}
+.priority-badge.alta{background:var(--crit)}
+.priority-badge.media{background:var(--med)}
+.priority-badge.baja{background:var(--low)}
+.priority-select{border:1px solid var(--sk-gray);padding:5px 8px;background:var(--sk-white);font-family:inherit;font-size:10px;text-transform:uppercase;letter-spacing:.12em;cursor:pointer;font-weight:700;color:var(--sk-black);border-radius:12px}
+.priority-select:focus{outline:2px solid var(--sk-blue)}
+.region-select{border:1px solid var(--sk-gray);padding:5px 8px;background:var(--sk-white);font-family:inherit;font-size:11px;cursor:pointer;font-weight:600;color:var(--sk-black);border-radius:4px;width:100%}
+.region-select:focus{outline:2px solid var(--sk-blue)}
+.region-select:disabled{background:var(--sk-gray-light);color:var(--sk-gray-mid);cursor:not-allowed;font-style:italic}
+.type-tag{display:inline-block;padding:3px 10px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;background:var(--sk-gray-light);color:var(--sk-black);border-radius:4px;border:1px solid var(--sk-gray)}
+.row-actions{display:flex;gap:4px}
+.row-actions button{background:transparent;border:1px solid var(--sk-gray);color:var(--sk-gray-dark);width:28px;height:28px;cursor:pointer;font-size:14px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;transition:all .15s;border-radius:4px}
+.row-actions button:hover{background:var(--sk-blue);color:#fff;border-color:var(--sk-blue)}
+.row-actions button.del-btn:hover{background:var(--crit);border-color:var(--crit)}
+.country-flag{display:inline-block;font-size:9px;margin-right:4px;padding:2px 6px;background:var(--sk-blue);color:var(--sk-white);font-weight:700;letter-spacing:.12em;border-radius:3px}
+.participants-cell{display:flex;flex-direction:column;gap:6px;min-height:24px}
+.participants-list{display:flex;flex-wrap:wrap;gap:4px}
+.participant-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 8px 4px 10px;background:rgba(8,171,226,.1);color:var(--sk-blue-deep);border:1px solid rgba(8,171,226,.3);border-radius:14px;font-size:11px;font-weight:600;max-width:100%;position:relative}
+.participant-chip.invited{background:rgba(46,125,50,.1);color:var(--success);border-color:rgba(46,125,50,.4)}
+.participant-chip.invited .name{color:var(--success)}
+.participant-chip .name{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:110px}
+.participant-chip .email{font-weight:400;color:var(--sk-gray-dark);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:130px}
+.participant-chip .check{color:var(--success);font-weight:900;font-size:13px;line-height:1}
+.participant-chip .ics-btn{background:var(--sk-blue);color:#fff;border:none;width:18px;height:18px;border-radius:50%;cursor:pointer;font-size:11px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;flex-shrink:0;transition:background .15s}
+.participant-chip .ics-btn:hover{background:var(--sk-blue-deep)}
+.participant-chip.invited .ics-btn{background:var(--sk-gray);color:var(--sk-gray-dark)}
+.participant-chip.invited .ics-btn:hover{background:var(--med);color:#fff}
+.participant-chip .remove{cursor:pointer;color:var(--sk-blue-deep);font-weight:700;line-height:1;opacity:.55;transition:opacity .15s,color .15s;font-size:14px;flex-shrink:0}
+.participant-chip .remove:hover{opacity:1;color:var(--crit)}
+.participants-actions{display:flex;gap:6px;margin-top:2px;flex-wrap:wrap}
+.add-participant{background:transparent;border:1px dashed var(--sk-gray-mid);color:var(--sk-gray-dark);padding:3px 10px;border-radius:12px;font-family:inherit;font-size:11px;cursor:pointer;transition:all .15s;font-weight:600}
+.add-participant:hover{border-color:var(--sk-blue);color:var(--sk-blue);background:rgba(8,171,226,.05)}
+.invite-pending-btn{background:var(--success);color:#fff;border:1px solid var(--success);padding:3px 10px;border-radius:12px;font-family:inherit;font-size:10px;cursor:pointer;font-weight:700;letter-spacing:.05em;text-transform:uppercase;transition:all .15s}
+.invite-pending-btn:hover{background:#1B5E20;border-color:#1B5E20}
+.participant-form-inline{display:flex;flex-direction:column;gap:6px;padding:10px;background:rgba(8,171,226,.06);border:1px solid var(--sk-blue);border-radius:6px;position:relative}
+.autocomplete-wrap{position:relative}
+.autocomplete-wrap input{width:100%;border:1px solid var(--sk-gray);padding:6px 9px;font-family:inherit;font-size:12px;border-radius:4px;background:var(--sk-white)}
+.autocomplete-wrap input:focus{outline:1px solid var(--sk-blue);border-color:var(--sk-blue)}
+.autocomplete-suggestions{position:absolute;top:calc(100% + 2px);left:0;right:0;background:var(--sk-white);border:1px solid var(--sk-blue);border-radius:4px;max-height:200px;overflow-y:auto;z-index:50;box-shadow:0 6px 20px rgba(22,23,25,.15);display:none}
+.autocomplete-suggestions.show{display:block}
+.autocomplete-item{padding:8px 12px;cursor:pointer;font-size:12px;transition:background .1s;border-bottom:1px solid var(--sk-gray-light);display:flex;flex-direction:column;gap:1px}
+.autocomplete-item:last-child{border-bottom:none}
+.autocomplete-item:hover,.autocomplete-item.active{background:rgba(8,171,226,.1)}
+.autocomplete-item .ac-name{font-weight:700;color:var(--sk-black)}
+.autocomplete-item .ac-email{font-size:11px;color:var(--sk-gray-dark)}
+.autocomplete-empty{padding:10px 12px;font-size:11px;color:var(--sk-gray-mid);font-style:italic;text-align:center}
+.participant-form-inline .btns{display:flex;gap:4px;justify-content:flex-end}
+.participant-form-inline .btns button{border:none;padding:5px 12px;border-radius:4px;font-family:inherit;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;cursor:pointer}
+.participant-form-inline .btns .save{background:var(--sk-blue);color:#fff}
+.participant-form-inline .btns .save:hover{background:var(--sk-blue-deep)}
+.participant-form-inline .btns .cancel{background:var(--sk-gray);color:var(--sk-black)}
+.timeline{position:relative;padding:20px 0}
+.month-block{margin-bottom:36px;border-left:3px solid var(--sk-black);padding-left:28px;position:relative}
+.month-block::before{content:'';position:absolute;left:-12px;top:0;width:21px;height:21px;background:var(--sk-blue);border:3px solid var(--sk-gray-light);border-radius:50%;box-shadow:0 0 0 2px var(--sk-black)}
+.month-header{font-weight:800;font-size:28px;margin-bottom:4px;letter-spacing:-.02em;color:var(--sk-black)}
+.month-header .year{color:var(--sk-blue);font-weight:700}
+.month-count{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sk-gray-dark);margin-bottom:16px;font-weight:700}
+.event-card{background:var(--sk-white);padding:18px 22px;margin-bottom:12px;position:relative;display:grid;grid-template-columns:80px 1fr auto;gap:20px;align-items:start;transition:all .2s;border-radius:8px;box-shadow:0 1px 3px rgba(22,23,25,.06)}
+.event-card:hover{transform:translateX(4px);box-shadow:0 4px 16px rgba(22,23,25,.1)}
+.event-card[data-prio="alta"]{border-left:5px solid var(--crit)}
+.event-card[data-prio="media"]{border-left:5px solid var(--med)}
+.event-card[data-prio="baja"]{border-left:5px solid var(--low)}
+.event-date{text-align:center;border-right:1px solid var(--sk-gray);padding-right:16px}
+.event-date .day{font-size:32px;font-weight:800;line-height:1;color:var(--sk-blue);letter-spacing:-.02em}
+.event-date .month{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sk-gray-dark);margin-top:4px;font-weight:700}
+.event-body h3{font-size:17px;line-height:1.25;margin-bottom:8px;font-weight:700;color:var(--sk-black)}
+.event-meta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px;font-size:11px;color:var(--sk-gray-dark);letter-spacing:.03em;font-weight:500}
+.event-meta span{display:flex;align-items:center;gap:4px}
+.event-notes{font-size:12px;line-height:1.55;color:var(--sk-gray-dark);font-style:italic;margin-bottom:6px}
+.event-participants{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;align-items:center}
+.event-participants .label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--sk-gray-dark);font-weight:700;margin-right:4px}
+.event-prio-badge{align-self:start}
+.directory-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.person-card{background:var(--sk-white);padding:16px 18px;border-radius:8px;box-shadow:0 1px 3px rgba(22,23,25,.05);border-left:4px solid var(--sk-blue);display:flex;flex-direction:column;gap:6px;transition:all .15s;position:relative}
+.person-card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(22,23,25,.1)}
+.person-avatar{width:40px;height:40px;background:var(--sk-blue);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;letter-spacing:.02em;flex-shrink:0}
+.person-header{display:flex;align-items:center;gap:12px}
+.person-name{font-weight:700;font-size:15px;color:var(--sk-black);line-height:1.2}
+.person-email{font-size:12px;color:var(--sk-gray-dark);word-break:break-all}
+.person-stats{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--sk-gray-mid);font-weight:700;margin-top:4px}
+.person-stats strong{color:var(--sk-blue)}
+.person-actions{display:flex;gap:6px;margin-top:8px}
+.person-actions button{flex:1;background:var(--sk-gray-light);border:1px solid var(--sk-gray);color:var(--sk-gray-dark);padding:5px 8px;border-radius:4px;cursor:pointer;font-family:inherit;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:all .15s}
+.person-actions button:hover{background:var(--sk-blue);color:#fff;border-color:var(--sk-blue)}
+.person-actions button.danger:hover{background:var(--crit);border-color:var(--crit)}
+.directory-empty{text-align:center;padding:80px 20px;background:var(--sk-white);border-radius:8px;color:var(--sk-gray-dark);box-shadow:0 1px 3px rgba(22,23,25,.05)}
+.directory-empty .icon{font-size:48px;opacity:.3;margin-bottom:16px}
+.directory-empty p{margin-bottom:8px}
+.directory-search{padding:8px 12px;border:1px solid var(--sk-gray);border-radius:4px;font-family:inherit;font-size:13px;width:250px}
+.directory-search:focus{outline:none;border-color:var(--sk-blue)}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(22,23,25,.75);backdrop-filter:blur(4px);z-index:100;align-items:center;justify-content:center;padding:20px}
+.modal-overlay.active{display:flex}
+.modal{background:var(--sk-white);max-width:680px;width:100%;padding:36px;box-shadow:0 20px 60px rgba(0,0,0,.4);border-radius:12px;border-top:6px solid var(--sk-blue);max-height:90vh;overflow-y:auto}
+.modal h2{font-size:26px;margin-bottom:24px;padding-bottom:16px;border-bottom:2px solid var(--sk-gray);font-weight:700;color:var(--sk-black);letter-spacing:-.01em}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-field{display:flex;flex-direction:column;gap:6px}
+.form-field.full{grid-column:1/-1}
+.form-field label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sk-gray-dark);font-weight:700}
+.form-field input,.form-field select,.form-field textarea{font-family:inherit;font-size:14px;padding:9px 12px;border:1px solid var(--sk-gray);background:var(--sk-white);color:var(--sk-black);border-radius:4px;font-weight:500;transition:border-color .15s}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{outline:none;border-color:var(--sk-blue);box-shadow:0 0 0 3px rgba(8,171,226,.15)}
+.form-field textarea{resize:vertical;min-height:70px}
+.form-help{font-size:11px;color:var(--sk-gray-dark);font-style:italic;margin-top:2px}
+.participants-builder{border:1px solid var(--sk-gray);border-radius:6px;padding:12px;background:var(--sk-gray-light);display:flex;flex-direction:column;gap:8px}
+.participant-row{display:grid;grid-template-columns:1fr 1.3fr auto;gap:8px;align-items:center;position:relative}
+.participant-row .autocomplete-wrap{position:relative}
+.participant-row input{width:100%;padding:7px 10px;border:1px solid var(--sk-gray);border-radius:4px;font-family:inherit;font-size:13px;background:var(--sk-white)}
+.participant-row input:focus{outline:none;border-color:var(--sk-blue)}
+.participant-row input.invalid{border-color:var(--crit);background:rgba(229,57,53,.05)}
+.participant-row button{background:transparent;border:1px solid var(--sk-gray);color:var(--sk-gray-dark);width:30px;height:30px;cursor:pointer;font-size:16px;line-height:1;border-radius:4px;transition:all .15s}
+.participant-row button:hover{background:var(--crit);color:#fff;border-color:var(--crit)}
+.add-row-btn{background:transparent;border:1px dashed var(--sk-blue);color:var(--sk-blue-deep);padding:8px;cursor:pointer;font-family:inherit;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;border-radius:4px;transition:all .15s}
+.add-row-btn:hover{background:var(--sk-blue);color:#fff}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:28px}
+.empty{text-align:center;padding:80px 20px;color:var(--sk-gray-dark);font-style:italic}
+.footnote{margin-top:48px;padding:24px;background:var(--sk-white);border-radius:8px;font-size:12px;color:var(--sk-gray-dark);line-height:1.6;letter-spacing:.02em;box-shadow:0 1px 3px rgba(22,23,25,.05);border-left:4px solid var(--sk-blue)}
+.footnote strong{color:var(--sk-blue-deep);font-weight:700}
+.footnote p{margin-bottom:8px}
+.footnote p:last-child{margin-bottom:0}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120%);background:var(--sk-black);color:var(--sk-white);padding:14px 26px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;transition:transform .3s cubic-bezier(.4,0,.2,1);z-index:200;border-left:4px solid var(--sk-blue);border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.toast.success{border-left-color:var(--success)}
+.directory-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:12px}
+.directory-title{font-size:22px;font-weight:700;color:var(--sk-black)}
+.sync-status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:14px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--sk-gray-light);color:var(--sk-gray-dark);margin-bottom:-2px}
+.sync-status .dot{width:8px;height:8px;border-radius:50%;background:var(--sk-gray-mid);flex-shrink:0;transition:background .2s}
+.sync-status.ok{background:rgba(46,125,50,.1);color:var(--success)}
+.sync-status.ok .dot{background:var(--success)}
+.sync-status.syncing{background:rgba(8,171,226,.1);color:var(--sk-blue-deep)}
+.sync-status.syncing .dot{background:var(--sk-blue);animation:pulse 1.2s infinite}
+.sync-status.error{background:rgba(229,57,53,.1);color:var(--crit)}
+.sync-status.error .dot{background:var(--crit)}
+.sync-status .hint{cursor:help}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.pending-banner{background:linear-gradient(135deg,var(--success) 0%,#1B5E20 100%);color:#fff;padding:18px 24px;border-radius:8px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;box-shadow:0 4px 12px rgba(46,125,50,.25)}
+.pending-banner .info{flex:1;min-width:240px}
+.pending-banner .info h3{font-size:18px;font-weight:800;margin-bottom:4px;letter-spacing:-.01em}
+.pending-banner .info p{font-size:13px;opacity:.95;line-height:1.4}
+.pending-banner .info p strong{font-weight:800}
+.banner-actions{display:flex;gap:8px;flex-wrap:wrap}
+.pending-banner button{border:none;padding:12px 18px;font-family:inherit;font-size:12px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;font-weight:800;border-radius:4px;transition:all .15s;white-space:nowrap}
+.pending-banner button.primary-action{background:#fff;color:var(--success)}
+.pending-banner button.secondary-action{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.pending-banner button:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.pending-banner button.secondary-action:hover{background:rgba(255,255,255,.28)}
+@media (max-width:900px){.bars-deco{opacity:.3}}
+@media (max-width:768px){table{font-size:11px}th,td{padding:8px 6px}.form-grid{grid-template-columns:1fr}.event-card{grid-template-columns:60px 1fr;padding:14px}.event-prio-badge{grid-column:2;justify-self:start}.bars-deco{display:none}.participant-row{grid-template-columns:1fr}}
+@media (max-width:600px){.controls{flex-direction:column;align-items:stretch}.filter-group{width:100%}.action-group{width:100%}.action-group .btn{flex:1}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="bars-deco" aria-hidden="true">
+    <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    <div class="bar"></div><div class="bar outline"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="brand-row">
+      <svg class="iso" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-label="Skillnest">
+        <rect x="6" y="6" width="20" height="6" rx="3"/>
+        <rect x="6" y="16" width="30" height="6" rx="3"/>
+        <rect x="6" y="26" width="24" height="6" rx="3"/>
+        <rect x="6" y="36" width="34" height="6" rx="3"/>
+      </svg>
+      <div>
+        <div class="brand-name">Skillnest</div>
+        <div class="tagline">DESBLOQUEA <span>TU POTENCIAL</span></div>
+      </div>
+    </div>
+    <h1>Calendario de eventos <span class="accent">2026</span></h1>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="tabs">
+    <button class="tab active" data-tab="table">📋 Tabla editable</button>
+    <button class="tab" data-tab="timeline">📅 Línea de tiempo</button>
+    <button class="tab" data-tab="directory">👥 Mi equipo <span class="tab-count" id="directoryCount">0</span></button>
+    <div class="sync-status" id="syncStatus" style="margin-left:auto"><span class="dot"></span><span class="label">Iniciando...</span></div>
+  </div>
+
+  <section class="table-section active" id="tableSection">
+    <div id="pendingBanner"></div>
+
+    <div class="controls">
+      <div class="filter-group">
+        <label>Filtrar:</label>
+        <select id="filterCountry">
+          <option value="">Todos los países</option>
+          <option value="Chile">🇨🇱 Chile</option><option value="LATAM">🌎 LATAM</option>
+          <option value="Brasil">🇧🇷 Brasil</option><option value="Perú">🇵🇪 Perú</option>
+          <option value="Argentina">🇦🇷 Argentina</option><option value="Colombia">🇨🇴 Colombia</option>
+          <option value="México">🇲🇽 México</option><option value="El Salvador">🇸🇻 El Salvador</option>
+          <option value="Internacional">🌍 Internacional</option>
+        </select>
+        <select id="filterRegion"><option value="">Todas las regiones</option></select>
+        <select id="filterType"><option value="">Todos los tipos</option></select>
+        <select id="filterPriority">
+          <option value="">Todas las prioridades</option>
+          <option value="Alta">Alta</option><option value="Media">Media</option><option value="Baja">Baja</option>
+        </select>
+        <input type="search" id="search" placeholder="Buscar…">
+      </div>
+      <div class="action-group">
+        <button class="btn primary" id="addBtn">+ Agregar evento</button>
+        <button class="btn ghost" id="syncBtn" title="Sincronizar con Google Sheets">🔄 Sincronizar</button>
+        <button class="btn ghost" id="exportBtn">↓ Exportar CSV</button>
+        <button class="btn ghost" id="exportJsonBtn" title="Descargar todo el calendario para compartirlo con el equipo">📤 Exportar JSON</button>
+        <button class="btn ghost" id="importJsonBtn" title="Importar y fusionar datos compartidos por el equipo">📥 Importar JSON</button>
+        <input type="file" id="importJsonInput" accept=".json,application/json" style="display:none">
+        <button class="btn ghost danger" id="resetBtn">↻ Restaurar base</button>
+      </div>
+    </div>
+
+    <div class="stats-row" id="statsRow"></div>
+    <div class="table-wrap">
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:100px">Fecha</th><th>Evento</th>
+              <th style="width:130px">Tipo</th>
+              <th style="width:130px">Ubicación</th>
+              <th style="width:130px">Región (Chile)</th>
+              <th style="width:90px">Prioridad</th>
+              <th style="width:260px">Participantes Skillnest</th>
+              <th>Comentarios</th>
+              <th style="width:70px"></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="timeline-section" id="timelineSection">
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <section class="directory-section" id="directorySection">
+    <div class="directory-header">
+      <div>
+        <div class="directory-title">Personas guardadas</div>
+        <p style="font-size:12px;color:var(--sk-gray-dark);margin-top:4px">
+          Cada persona que agregas a un evento queda guardada aquí. Al escribir su nombre o correo en futuros eventos aparecerá como sugerencia.
+        </p>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <input type="search" id="directorySearch" class="directory-search" placeholder="Buscar persona…">
+        <button class="btn primary" id="addPersonBtn">+ Agregar persona</button>
+      </div>
+    </div>
+    <div id="directoryContent"></div>
+  </section>
+
+  <div class="footnote">
+    <p><strong>Flujo recomendado (quincenal):</strong> agrega participantes a los eventos durante la semana. Cuando estés lista para enviar las invitaciones pendientes, usa <strong style="color:var(--success)">"✉️ Generar instrucciones por correo"</strong>: se prepara un correo con el detalle de todos los eventos y participantes pendientes para enviar a un asistente (o a ti misma) que cree los eventos en Google Calendar. Al crearlos y guardarlos, Google enviará las invitaciones reales por correo a todos los participantes.</p>
+    <p><strong>¿Por qué no enviar directo?</strong> Este HTML no tiene credenciales de tu Google Calendar (sería un riesgo de seguridad). Cuando Google Calendar importa un .ics directamente, no envía correos automáticamente a los demás invitados; sí lo hace si los eventos son <em>creados</em> desde una cuenta organizadora. Por eso esta vía (instrucciones por correo) es la más confiable.</p>
+    <p><strong>Alternativa rápida:</strong> el botón "↓ Descargar .ics consolidado" te da un archivo importable a tu propio calendario, útil si quieres ver todos los eventos en tu vista personal.</p>
+    <p><strong>Prioridades:</strong> <em>Alta</em> = asistencia obligatoria. <em>Media</em> = networking y marca. <em>Baja</em> = monitoreo. Tus cambios se guardan localmente.</p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <h2 id="modalTitle">Nuevo evento</h2>
+    <div class="form-grid">
+      <div class="form-field"><label>Fecha inicio</label><input type="date" id="f_date"></div>
+      <div class="form-field"><label>Fecha fin (opcional)</label><input type="date" id="f_dateEnd"></div>
+      <div class="form-field full"><label>Nombre del evento</label><input type="text" id="f_name" placeholder="Ej: AWS Summit Santiago 2026"></div>
+      <div class="form-field">
+        <label>Tipo</label>
+        <select id="f_type">
+          <option>Tecnología / IA</option><option>EdTech / Educación</option>
+          <option>RRHH / Talento</option><option>Startups / Innovación</option>
+          <option>Minería / Industria</option><option>Cloud / Desarrolladores</option>
+          <option>Negocios / Liderazgo</option><option>Cliente Skillnest</option>
+          <option>Gobierno / Política pública</option><option>Otro</option>
+        </select>
+      </div>
+      <div class="form-field"><label>Ubicación (ciudad/lugar)</label><input type="text" id="f_location" placeholder="Ej: Santiago, Hotel W"></div>
+      <div class="form-field">
+        <label>País / Región</label>
+        <select id="f_country">
+          <option>Chile</option><option>Brasil</option><option>Perú</option>
+          <option>Argentina</option><option>Colombia</option><option>México</option>
+          <option>El Salvador</option><option>LATAM</option><option>Internacional</option>
+        </select>
+      </div>
+      <div class="form-field" id="f_region_field">
+        <label>Región (solo Chile)</label>
+        <select id="f_region"></select>
+      </div>
+      <div class="form-field"><label>Prioridad</label><select id="f_priority"><option>Alta</option><option>Media</option><option>Baja</option></select></div>
+      <div class="form-field full">
+        <label>Participantes Skillnest</label>
+        <div class="participants-builder" id="participantsBuilder"></div>
+        <div class="form-help">Empieza a escribir un nombre o correo: las personas guardadas aparecerán como sugerencia.</div>
+      </div>
+      <div class="form-field full"><label>Comentarios / Por qué nos interesa</label><textarea id="f_notes" placeholder="Cliente presente, posible alianza, tema relevante…"></textarea></div>
+      <div class="form-field full"><label>URL (opcional)</label><input type="url" id="f_url" placeholder="https://…"></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="cancelBtn">Cancelar</button>
+      <button class="btn primary" id="saveBtn">Guardar evento</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="personModal">
+  <div class="modal" style="max-width:480px">
+    <h2 id="personModalTitle">Nueva persona</h2>
+    <div class="form-grid" style="grid-template-columns:1fr">
+      <div class="form-field"><label>Nombre completo</label><input type="text" id="p_name" placeholder="Ej: María Pérez"></div>
+      <div class="form-field"><label>Correo electrónico</label><input type="email" id="p_email" placeholder="maria@skillnest.cl"></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="personCancelBtn">Cancelar</button>
+      <button class="btn primary" id="personSaveBtn">Guardar persona</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="instructionsModal">
+  <div class="modal" style="max-width:800px">
+    <h2>✉️ Instrucciones por correo <span id="instructionsCount" style="font-size:13px;color:var(--success);font-weight:600;letter-spacing:.05em;margin-left:10px"></span></h2>
+    <p style="font-size:13px;color:var(--sk-gray-dark);line-height:1.5;margin-bottom:20px">
+      Envía este detalle a quien gestione los calendarios (un asistente, tú mismo/a desde otra cuenta, etc.). Al recibirlo, esa persona creará los eventos en Google Calendar agregando a los invitados, y Google enviará las invitaciones automáticamente al guardar.
+    </p>
+    <div class="form-grid" style="grid-template-columns:1fr 1fr">
+      <div class="form-field">
+        <label>Para (correo del destinatario, opcional)</label>
+        <input type="email" id="instructionsTo" placeholder="asistente@skillnest.cl">
+      </div>
+      <div class="form-field">
+        <label>Asunto</label>
+        <input type="text" id="instructionsSubject">
+      </div>
+      <div class="form-field full">
+        <label>Mensaje (editable)</label>
+        <textarea id="instructionsText" style="min-height:300px;font-family:'Courier New',monospace;font-size:12px;line-height:1.5"></textarea>
+      </div>
+    </div>
+    <div class="modal-actions" style="justify-content:space-between">
+      <button class="btn ghost" id="instructionsCloseBtn">Cerrar</button>
+      <div style="display:flex;gap:8px">
+        <button class="btn ghost" id="copyInstructionsBtn">📋 Copiar texto</button>
+        <button class="btn success" id="sendInstructionsBtn">✉️ Abrir en mi cliente de correo</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="importPreviewModal">
+  <div class="modal" style="max-width:640px">
+    <h2>📥 Importar y fusionar datos</h2>
+    <p style="font-size:13px;color:var(--sk-gray-dark);line-height:1.5;margin-bottom:20px">
+      Revisa el resumen de lo que se va a agregar a tu calendario. Los duplicados (mismo nombre + fecha del evento, o mismo correo de persona) <strong>se omiten automáticamente</strong>. Los eventos ya existentes a los que se les agregan participantes nuevos se fusionarán.
+    </p>
+    <div id="importPreviewContent" style="background:var(--sk-gray-light);padding:16px;border-radius:6px;font-size:13px;line-height:1.7;max-height:300px;overflow-y:auto"></div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="importCancelBtn">Cancelar</button>
+      <button class="btn primary" id="importConfirmBtn">Confirmar importación</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="confirmModal">
+  <div class="modal" style="max-width:440px">
+    <h2 id="confirmTitle">Confirmar</h2>
+    <p id="confirmMessage" style="font-size:14px;line-height:1.5;color:var(--sk-gray-dark);margin-bottom:20px;white-space:pre-line"></p>
+    <div class="modal-actions">
+      <button class="btn ghost" id="confirmCancelBtn">Cancelar</button>
+      <button class="btn danger" id="confirmOkBtn" style="background:var(--crit);border-color:var(--crit);color:#fff">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY='skillnest_events_v4',PEOPLE_KEY='skillnest_people_v1';
+
+// === CONFIGURACIÓN GOOGLE SHEETS ===
+// URL del Apps Script publicado. Cambiar solo si se redespliega el script.
+const SHEETS_API_URL = 'https://script.google.com/a/macros/skillnest.com/s/AKfycbzOMG3I6FP2M82OLhmZCMyOgQLoESsV_KEfhBVs4W3Nvhq7djFko0Jd4emvdVcvuKHY/exec';
+const SYNC_ENABLED = true; // poner false para volver a modo local
+
+let lastSyncedAt = null;
+let isSyncing = false;
+let pendingSave = false;
+const MONTHS=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const MONTHS_FULL=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+
+const CHILE_REGIONS = [
+  'Arica y Parinacota','Tarapacá','Antofagasta','Atacama','Coquimbo',
+  'Valparaíso','Metropolitana','O\'Higgins','Maule','Ñuble',
+  'Biobío','La Araucanía','Los Ríos','Los Lagos','Aysén','Magallanes',
+  'Multi-regional'
+];
+
+const BASE_EVENTS=[
+{date:'2026-01-12',dateEnd:'2026-01-17',name:'Congreso Futuro 2026',type:'Tecnología / IA',location:'Santiago + 16 regiones',region:'Multi-regional',country:'Chile',priority:'Alta',participants:[],notes:'Principal encuentro de divulgación científica y tecnológica de LATAM. Gratuito, 120+ speakers, 3 Premios Nobel. Incluye Cumbre del Futuro del Trabajo (16 enero).',url:'https://congresofuturo.cl'},
+{date:'2026-01-25',name:'Congreso de Logística 2026',type:'Negocios / Liderazgo',location:'Hotel W, Las Condes',region:'Metropolitana',country:'Chile',priority:'Baja',participants:[],notes:'Networking con sector logístico. Potencial para programas de capacitación operacional.',url:'https://congresologistica.cl'},
+{date:'2026-03-15',name:'Foro BHP — Talento Digital (referencial)',type:'Cliente Skillnest',location:'Antofagasta',region:'Antofagasta',country:'Chile',priority:'Alta',participants:[],notes:'CLIENTE BHP. Confirmar fecha con cuenta. Activación de programa Desarrolladores en Práctica y vinculación con becas Talento Digital.',url:''},
+{date:'2026-03-17',dateEnd:'2026-03-19',name:'EDUTIC CDMX 2026',type:'EdTech / Educación',location:'Ciudad de México',region:'',country:'México',priority:'Alta',participants:[],notes:'Encuentro presencial con instituciones educativas mexicanas. Comunidad EdTech LATAM más relevante.',url:'https://event.edutic.org'},
+{date:'2026-04-08',dateEnd:'2026-04-09',name:'Congreso América Digital 2026',type:'Tecnología / IA',location:'Espacio Riesco, Santiago',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Congreso latinoamericano de IA, Tech y Negocios. 5.000+ C-Levels, 200+ conferencias.',url:'https://congreso.america-digital.com'},
+{date:'2026-04-15',name:'The Annual HR Conference 2026 — Seminarium',type:'RRHH / Talento',location:'Santiago',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Conferencia premium para alta dirección de personas LATAM. Foco IA + power skills. Confirmar fecha.',url:'https://seminarium.com/eventos/the-annual-hr-conference-2026'},
+{date:'2026-05-12',dateEnd:'2026-05-14',name:'HRday 2026 (8ª edición)',type:'RRHH / Talento',location:'Centro Parque + Online',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Día del Profesional de RRHH. 6.000+ profesionales. CLAVE para presentar oferta corporativa.',url:'https://redderrhh.com/hr-day-2026'},
+{date:'2026-05-20',name:'Lanzamiento Programa Banco de Chile (referencial)',type:'Cliente Skillnest',location:'Santiago',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'CLIENTE Banco de Chile. 5+ proyectos formativos desde 2022, 160+ personas. Aprovechar para case study.',url:''},
+{date:'2026-05-30',name:'AWS Community Day Chile 2026',type:'Cloud / Desarrolladores',location:'Duoc UC Sede San Joaquín',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Evento técnico AWS. Audiencia de desarrolladores y arquitectos. Posible patrocinio para bootcamps Cloud.',url:'https://www.awscommunitydaychile.com'},
+{date:'2026-06-08',dateEnd:'2026-06-11',name:'EXPONOR 2026',type:'Minería / Industria',location:'Antofagasta',region:'Antofagasta',country:'Chile',priority:'Alta',participants:[],notes:'CLIENTES presentes: BHP, Antofagasta Minerals, SQM, Codelco. 32+ países. Imperdible para cuentas existentes.',url:'https://exponor.cl'},
+{date:'2026-06-08',dateEnd:'2026-06-11',name:'Web Summit Rio 2026',type:'Startups / Innovación',location:'Riocentro, Rio de Janeiro',region:'',country:'Brasil',priority:'Alta',participants:[],notes:'Mayor evento tech de Sudamérica. 34.000+ asistentes. Apertura a expansión Brasil.',url:'https://rio.websummit.com'},
+{date:'2026-06-09',dateEnd:'2026-06-11',name:'EDUTIC Santiago 2026 (XIII)',type:'EdTech / Educación',location:'Hotel Renaissance Santiago',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Eje Ultrapersonalización Educación. Oportunidad de sponsor o speaker. Core para posicionamiento.',url:'https://conference.edutic.org/cl/santiago2026'},
+{date:'2026-06-10',name:'Interconnected Chile 2026 — NTT DATA',type:'Tecnología / IA',location:'Santiago',region:'Metropolitana',country:'Chile',priority:'Media',participants:[],notes:'Evento de líderes TI. Networking con CIOs y partners. Potencial alianza B2B.',url:'https://cl.nttdata.com/insights/events/interconnected-chile'},
+{date:'2026-06-17',name:'XXIII Conferencia ElecGas 2026',type:'Negocios / Liderazgo',location:'Hotel Marina Las Condes, Santiago',region:'Metropolitana',country:'Chile',priority:'Baja',participants:[],notes:'Transición energética. Oportunidad reskilling sector energía.',url:'https://www.elecgas.cl'},
+{date:'2026-07-23',dateEnd:'2026-07-25',name:'Smart City Expo Santiago 2026',type:'Tecnología / IA',location:'Estación Mapocho, Santiago',region:'Metropolitana',country:'Chile',priority:'Media',participants:[],notes:'4ª edición. 12.000+ visitantes. Transformación urbana, IA aplicada al sector público.',url:'https://www.smartcityexposantiago.com'},
+{date:'2026-07-29',name:'IV Conferencia ProyectMin 2026',type:'Minería / Industria',location:'Best Western Premier, Santiago',region:'Metropolitana',country:'Chile',priority:'Media',participants:[],notes:'Activación de megaproyectos mineros. Networking con ejecutivos que demandan talento técnico.',url:'https://www.proyectmin.cl'},
+{date:'2026-08-10',name:'Programa Anglo American — Capacitación (referencial)',type:'Cliente Skillnest',location:'Santiago / Faena',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'CLIENTE Anglo American. Confirmar con cuenta fechas de hitos. Visibilidad para áreas operaciones y RR.HH.',url:''},
+{date:'2026-08-15',name:'EDUTIC Medellín 2026',type:'EdTech / Educación',location:'Medellín',region:'',country:'Colombia',priority:'Media',participants:[],notes:'Foco en liderazgo y gestión de instituciones educativas. Apertura para expansión Colombia.',url:'https://event.edutic.org'},
+{date:'2026-08-19',name:'HRTrends Chile 2026',type:'RRHH / Talento',location:'Santiago',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Evento de Bonda. En ediciones previas asistieron Mercer, Microsoft, Itaú, Ripley. Audiencia HR perfecta.',url:'https://www.bonda.com/hr-trends'},
+{date:'2026-09-09',dateEnd:'2026-09-10',name:'11º Congreso Latam IA America Digital',type:'Tecnología / IA',location:'Espacio Riesco, Santiago',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Verificar duplicidad con abril. 5.000+ C-Levels. Stand de Skillnest puede ser muy efectivo.',url:'https://congreso.america-digital.com'},
+{date:'2026-09-15',name:'EDUTIC Florianópolis 2026',type:'EdTech / Educación',location:'Florianópolis',region:'',country:'Brasil',priority:'Media',participants:[],notes:'PRIMERA edición EDUTIC en Brasil. Estratégico para apertura brasileña.',url:'https://event.edutic.org'},
+{date:'2026-09-22',name:'Programa BancoEstado / Unilever (referencial)',type:'Cliente Skillnest',location:'Santiago',region:'Metropolitana',country:'Chile',priority:'Media',participants:[],notes:'CLIENTES BancoEstado y Unilever. Coordinar con account managers fechas de cohorts.',url:''},
+{date:'2026-09-29',dateEnd:'2026-10-01',name:'FISA / GL events Espacio Riesco',type:'Negocios / Liderazgo',location:'Espacio Riesco, Santiago',region:'Metropolitana',country:'Chile',priority:'Baja',participants:[],notes:'14ª edición. Feria multisectorial. Monitorear para detectar clientes potenciales.',url:''},
+{date:'2026-10-15',name:'EDUTIC Lima 2026',type:'EdTech / Educación',location:'Lima',region:'',country:'Perú',priority:'Media',participants:[],notes:'Foco en tecnología educativa. Mercado Perú es operación Skillnest activa.',url:'https://event.edutic.org'},
+{date:'2026-10-28',name:'ENADE 2026 (XLVIII)',type:'Negocios / Liderazgo',location:'Metropolitan Santiago, Vitacura',region:'Metropolitana',country:'Chile',priority:'Alta',participants:[],notes:'Mayor encuentro empresarial de Chile. ICARE, 1.200+ asistentes. CRÍTICO para visibilidad y nuevos clientes.',url:'https://www.icare.cl/actividad/xlviii-enade-2026'},
+{date:'2026-11-15',name:'7º Congreso EDUTIC Online 2026',type:'EdTech / Educación',location:'Virtual',region:'',country:'LATAM',priority:'Alta',participants:[],notes:'Congreso virtual EDUTIC. 70+ casos de éxito. Confirmar fecha. Sponsor virtual puede traer leads regionales.',url:'https://congreso.edutic.org'}
+];
+
+let events=[],people=[],editingIndex=null,editingPersonIndex=null,modalParticipants=[];
+
+// Modal de confirmación visual (reemplaza confirm() del browser que puede no funcionar en algunos contextos)
+function askConfirm(message, title){
+  return new Promise(resolve => {
+    const modal = document.getElementById('confirmModal');
+    document.getElementById('confirmTitle').textContent = title || 'Confirmar';
+    document.getElementById('confirmMessage').textContent = message;
+    modal.classList.add('active');
+    const okBtn = document.getElementById('confirmOkBtn');
+    const cancelBtn = document.getElementById('confirmCancelBtn');
+    const cleanup = (result) => {
+      modal.classList.remove('active');
+      okBtn.removeEventListener('click', onOk);
+      cancelBtn.removeEventListener('click', onCancel);
+      modal.removeEventListener('click', onBg);
+      document.removeEventListener('keydown', onKey);
+      resolve(result);
+    };
+    const onOk = () => cleanup(true);
+    const onCancel = () => cleanup(false);
+    const onBg = (e) => { if(e.target.id === 'confirmModal') cleanup(false); };
+    const onKey = (e) => {
+      if(e.key === 'Escape') cleanup(false);
+      if(e.key === 'Enter') cleanup(true);
+    };
+    okBtn.addEventListener('click', onOk);
+    cancelBtn.addEventListener('click', onCancel);
+    modal.addEventListener('click', onBg);
+    document.addEventListener('keydown', onKey);
+    setTimeout(() => okBtn.focus(), 50);
+  });
+}
+
+// === SINCRONIZACIÓN CON GOOGLE SHEETS ===
+async function syncFromSheets(){
+  if(!SYNC_ENABLED)return false;
+  try{
+    isSyncing = true;
+    updateSyncStatus('Sincronizando...');
+    const res = await fetch(SHEETS_API_URL + '?action=load', {method:'GET'});
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if(data.error) throw new Error(data.error);
+    if(Array.isArray(data.events)){
+      events = data.events.map(e => ({
+        ...e,
+        participants: (e.participants || []).map(p => ({
+          name: p.name || '',
+          email: p.email || '',
+          invited: !!p.invited,
+          invitedAt: p.invitedAt || null
+        }))
+      }));
+    }
+    if(Array.isArray(data.people)) people = data.people;
+    await window.storage.set(STORAGE_KEY, JSON.stringify(events));
+    await window.storage.set(PEOPLE_KEY, JSON.stringify(people));
+    lastSyncedAt = new Date();
+    updateSyncStatus('OK');
+    return true;
+  }catch(err){
+    console.error('Sync FROM error:', err);
+    updateSyncStatus('Error', err.message);
+    return false;
+  }finally{
+    isSyncing = false;
+  }
+}
+
+async function syncToSheets(){
+  if(!SYNC_ENABLED) return false;
+  if(isSyncing){ pendingSave = true; return false; }
+  try{
+    isSyncing = true;
+    updateSyncStatus('Guardando...');
+    const payload = JSON.stringify({events, people});
+    // Apps Script no permite preflight CORS con JSON estándar.
+    // Usamos text/plain para evitar preflight.
+    const res = await fetch(SHEETS_API_URL + '?action=save', {
+      method: 'POST',
+      headers: {'Content-Type': 'text/plain;charset=utf-8'},
+      body: payload
+    });
+    if(!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if(data.error) throw new Error(data.error);
+    lastSyncedAt = new Date();
+    updateSyncStatus('OK');
+    if(pendingSave){ pendingSave = false; setTimeout(syncToSheets, 100); }
+    return true;
+  }catch(err){
+    console.error('Sync TO error:', err);
+    updateSyncStatus('Error', err.message);
+    return false;
+  }finally{
+    isSyncing = false;
+  }
+}
+
+function updateSyncStatus(state, errorMsg){
+  const el = document.getElementById('syncStatus');
+  if(!el) return;
+  const time = lastSyncedAt ? lastSyncedAt.toLocaleTimeString('es-CL', {hour:'2-digit', minute:'2-digit'}) : '—';
+  if(state === 'Sincronizando...' || state === 'Guardando...'){
+    el.className = 'sync-status syncing';
+    el.innerHTML = `<span class="dot"></span><span class="label">${state}</span>`;
+  } else if(state === 'Error'){
+    el.className = 'sync-status error';
+    el.innerHTML = `<span class="dot"></span><span class="label">Sin conexión a Sheets</span><span class="hint" title="${escapeHtml(errorMsg||'')}">⚠️</span>`;
+  } else {
+    el.className = 'sync-status ok';
+    el.innerHTML = `<span class="dot"></span><span class="label">Sincronizado · ${time}</span>`;
+  }
+}
+
+async function loadAll(){
+  // Primero intenta cargar desde Google Sheets
+  if(SYNC_ENABLED){
+    const ok = await syncFromSheets();
+    if(ok && events.length > 0) return;
+    // Si falla o está vacío, continúa con carga local como fallback
+  }
+  try{
+    const r=await window.storage.get(STORAGE_KEY);
+    if(r&&r.value){
+      events=JSON.parse(r.value);
+      events.forEach(e=>{
+        if(!Array.isArray(e.participants))e.participants=[];
+        e.participants=e.participants.map(p=>typeof p==='string'?{name:p,email:'',invited:false}:{name:p.name||'',email:p.email||'',invited:!!p.invited,invitedAt:p.invitedAt||null});
+        if(typeof e.region==='undefined')e.region='';
+      });
+    }else{
+      events=JSON.parse(JSON.stringify(BASE_EVENTS));
+      events.forEach(e=>e.participants.forEach(p=>{p.invited=false;p.invitedAt=null;}));
+      await saveEvents();
+    }
+  }catch(e){
+    events=JSON.parse(JSON.stringify(BASE_EVENTS));
+    events.forEach(e=>e.participants.forEach(p=>{p.invited=false;p.invitedAt=null;}));
+    try{await saveEvents();}catch(_){}
+  }
+  try{
+    const r=await window.storage.get(PEOPLE_KEY);
+    if(r&&r.value)people=JSON.parse(r.value);
+    else{
+      const seen=new Set();
+      events.forEach(e=>(e.participants||[]).forEach(p=>{
+        if(p.name&&p.email){
+          const k=p.email.toLowerCase();
+          if(!seen.has(k)){seen.add(k);people.push({name:p.name,email:p.email});}
+        }
+      }));
+      await savePeople();
+    }
+  }catch(e){people=[];}
+}
+
+async function saveEvents(){
+  try{await window.storage.set(STORAGE_KEY,JSON.stringify(events));}catch(e){console.error(e);}
+  if(SYNC_ENABLED) syncToSheets(); // fire-and-forget; no await para no bloquear UI
+}
+async function savePeople(){
+  try{await window.storage.set(PEOPLE_KEY,JSON.stringify(people));}catch(e){console.error(e);}
+  if(SYNC_ENABLED) syncToSheets();
+}
+
+async function upsertPerson(name,email){
+  if(!name||!name.trim())return;
+  const cn=name.trim(),ce=(email||'').trim().toLowerCase();
+  if(!ce)return;
+  const idx=people.findIndex(p=>p.email.toLowerCase()===ce);
+  if(idx===-1)people.push({name:cn,email:ce});
+  else people[idx].name=cn;
+  await savePeople();
+}
+
+function pad(n){return String(n).padStart(2,'0');}
+function toICSDate(d){return d?d.replace(/-/g,''):'';}
+function addDays(d,n){const dt=new Date(d+'T00:00:00');dt.setDate(dt.getDate()+n);return `${dt.getFullYear()}-${pad(dt.getMonth()+1)}-${pad(dt.getDate())}`;}
+function escICS(s){if(s==null)return '';return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');}
+
+function vevent(event,attendees){
+  const uid=`skillnest-${event.date}-${(event.name||'').replace(/[^a-z0-9]/gi,'').toLowerCase()}-${Date.now()}-${Math.random().toString(36).slice(2,8)}@skillnest.cl`;
+  const dtstamp=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  const dtstart=toICSDate(event.date);
+  const endDate=event.dateEnd||event.date;
+  const dtend=toICSDate(addDays(endDate,1));
+  const summary=escICS(event.name);
+  const location=escICS([event.location,event.region,event.country].filter(Boolean).join(', '));
+  const descL=[];
+  if(event.notes)descL.push(event.notes);
+  if(event.url)descL.push('Más info: '+event.url);
+  descL.push('');descL.push('Agregado desde el Calendario de Eventos Skillnest 2026.');
+  const description=escICS(descL.join('\n'));
+  const att=(attendees||[]).filter(a=>a.email&&a.email.trim()).map(a=>`ATTENDEE;CN=${escICS(a.name||a.email)};RSVP=TRUE:mailto:${a.email.trim()}`);
+  return ['BEGIN:VEVENT',`UID:${uid}`,`DTSTAMP:${dtstamp}`,`DTSTART;VALUE=DATE:${dtstart}`,`DTEND;VALUE=DATE:${dtend}`,`SUMMARY:${summary}`,`LOCATION:${location}`,`DESCRIPTION:${description}`,'ORGANIZER;CN=Skillnest:mailto:eventos@skillnest.cl',...att,'STATUS:CONFIRMED','TRANSP:OPAQUE','END:VEVENT'].join('\r\n');
+}
+
+function buildICS(veventBlocks){
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Skillnest//Calendario Eventos 2026//ES','CALSCALE:GREGORIAN','METHOD:REQUEST',...veventBlocks,'END:VCALENDAR'].join('\r\n');
+}
+
+function downloadBlob(content,filename,mime){
+  const blob=new Blob([content],{type:mime||'text/calendar;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download=filename;
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url),100);
+}
+
+async function markInvited(eventIdx,partIdxs){
+  const now=new Date().toISOString();
+  partIdxs.forEach(pi=>{
+    if(events[eventIdx].participants[pi]){
+      events[eventIdx].participants[pi].invited=true;
+      events[eventIdx].participants[pi].invitedAt=now;
+    }
+  });
+  await saveEvents();
+}
+
+async function unmarkInvited(eventIdx,partIdx){
+  if(events[eventIdx].participants[partIdx]){
+    events[eventIdx].participants[partIdx].invited=false;
+    events[eventIdx].participants[partIdx].invitedAt=null;
+    await saveEvents();
+  }
+}
+
+async function inviteParticipant(ei,pi){
+  const ev=events[ei],p=ev.participants[pi];
+  if(!p.email||!p.email.trim()){alert(`Falta el correo de ${p.name}. Edita el participante para agregarlo.`);return;}
+  const isReinvite=p.invited;
+  if(isReinvite){
+    if(!(await askConfirm(`${p.name} ya fue agendado/a previamente. ¿Quieres descargar la invitación de nuevo?`,'Re-enviar invitación')))return;
+  }
+  const ics=buildICS([vevent(ev,[p])]);
+  const slug=(ev.name||'evento').replace(/[^a-z0-9]/gi,'_').toLowerCase().slice(0,40);
+  const ns=(p.name||'participante').replace(/[^a-z0-9]/gi,'_').toLowerCase().slice(0,20);
+  downloadBlob(ics,`${slug}_${ns}.ics`);
+  await markInvited(ei,[pi]);
+  render();
+  showToast(isReinvite?`Re-invitación descargada para ${p.name}`:`Invitación descargada y marcada como agendada`,'success');
+}
+
+function countPending(){
+  let count=0,eventsWithPending=0;
+  events.forEach(ev=>{
+    const pend=(ev.participants||[]).filter(p=>p.email&&p.email.trim()&&!p.invited);
+    if(pend.length>0){count+=pend.length;eventsWithPending++;}
+  });
+  return {count,eventsWithPending};
+}
+
+async function downloadAllPending(){
+  const blocks=[];
+  const toMark=[]; // [{eventIdx, partIdxs}]
+  let totalPeople=0;
+  events.forEach((ev,ei)=>{
+    const pendIdxs=[];
+    const pendPersons=[];
+    (ev.participants||[]).forEach((p,pi)=>{
+      if(p.email&&p.email.trim()&&!p.invited){
+        pendIdxs.push(pi);
+        pendPersons.push(p);
+      }
+    });
+    if(pendPersons.length>0){
+      blocks.push(vevent(ev,pendPersons));
+      toMark.push({eventIdx:ei,partIdxs:pendIdxs});
+      totalPeople+=pendPersons.length;
+    }
+  });
+  if(blocks.length===0){alert('No hay invitaciones pendientes.');return;}
+  const ics=buildICS(blocks);
+  const stamp=new Date().toISOString().split('T')[0];
+  downloadBlob(ics,`skillnest_invitaciones_pendientes_${stamp}.ics`);
+  // marcar todos
+  for(const t of toMark){await markInvited(t.eventIdx,t.partIdxs);}
+  render();
+  showToast(`${blocks.length} evento(s) y ${totalPeople} invitación(es) descargados y marcados como agendados`,'success');
+}
+
+async function downloadEventPending(ei){
+  const ev=events[ei];
+  const pendIdxs=[],pendPersons=[];
+  (ev.participants||[]).forEach((p,pi)=>{
+    if(p.email&&p.email.trim()&&!p.invited){
+      pendIdxs.push(pi);
+      pendPersons.push(p);
+    }
+  });
+  if(pendPersons.length===0){alert('No hay invitaciones pendientes en este evento.');return;}
+  const ics=buildICS([vevent(ev,pendPersons)]);
+  const slug=(ev.name||'evento').replace(/[^a-z0-9]/gi,'_').toLowerCase().slice(0,40);
+  downloadBlob(ics,`${slug}_pendientes.ics`);
+  await markInvited(ei,pendIdxs);
+  render();
+  showToast(`${pendPersons.length} invitación(es) descargadas para este evento`,'success');
+}
+
+function searchPeople(q){
+  const Q=(q||'').toLowerCase().trim();
+  if(!Q)return people.slice(0,8);
+  return people.filter(p=>p.name.toLowerCase().includes(Q)||p.email.toLowerCase().includes(Q)).slice(0,8);
+}
+
+function attachAutocomplete(input,onSelect){
+  const wrap=input.closest('.autocomplete-wrap');
+  if(!wrap)return;
+  let sug=wrap.querySelector('.autocomplete-suggestions');
+  if(!sug){sug=document.createElement('div');sug.className='autocomplete-suggestions';wrap.appendChild(sug);}
+  let activeIdx=-1,currentList=[];
+  function render(){
+    const m=searchPeople(input.value);currentList=m;activeIdx=-1;
+    if(m.length===0){
+      if(input.value.trim().length>0){sug.innerHTML='<div class="autocomplete-empty">No hay coincidencias. Se guardará como nuevo.</div>';sug.classList.add('show');}
+      else sug.classList.remove('show');
+      return;
+    }
+    sug.innerHTML=m.map((p,i)=>`<div class="autocomplete-item" data-i="${i}"><div><span class="ac-name">${escapeHtml(p.name)}</span></div><div class="ac-email">${escapeHtml(p.email)}</div></div>`).join('');
+    sug.classList.add('show');
+    sug.querySelectorAll('.autocomplete-item').forEach(el=>{
+      el.addEventListener('mousedown',e=>{e.preventDefault();const i=parseInt(el.dataset.i);onSelect(currentList[i]);sug.classList.remove('show');});
+    });
+  }
+  input.addEventListener('focus',render);
+  input.addEventListener('input',render);
+  input.addEventListener('blur',()=>setTimeout(()=>sug.classList.remove('show'),150));
+  input.addEventListener('keydown',e=>{
+    if(!sug.classList.contains('show'))return;
+    const items=sug.querySelectorAll('.autocomplete-item');
+    if(e.key==='ArrowDown'){e.preventDefault();activeIdx=Math.min(activeIdx+1,items.length-1);items.forEach((it,i)=>it.classList.toggle('active',i===activeIdx));}
+    else if(e.key==='ArrowUp'){e.preventDefault();activeIdx=Math.max(activeIdx-1,0);items.forEach((it,i)=>it.classList.toggle('active',i===activeIdx));}
+    else if(e.key==='Enter'&&activeIdx>=0){e.preventDefault();onSelect(currentList[activeIdx]);sug.classList.remove('show');}
+    else if(e.key==='Escape')sug.classList.remove('show');
+  });
+}
+function sortEvents(arr){return [...arr].sort((a,b)=>(a.date||'').localeCompare(b.date||''));}
+
+function getFilteredEvents(){
+  const c=document.getElementById('filterCountry').value;
+  const r=document.getElementById('filterRegion').value;
+  const t=document.getElementById('filterType').value;
+  const pr=document.getElementById('filterPriority').value;
+  const q=document.getElementById('search').value.toLowerCase().trim();
+  return sortEvents(events).filter(e=>{
+    if(c&&e.country!==c)return false;
+    if(r&&e.region!==r)return false;
+    if(t&&e.type!==t)return false;
+    if(pr&&e.priority!==pr)return false;
+    if(q){
+      const pt=(e.participants||[]).map(p=>`${p.name} ${p.email}`).join(' ');
+      const h=`${e.name} ${e.notes||''} ${e.location} ${e.region||''} ${pt}`.toLowerCase();
+      if(!h.includes(q))return false;
+    }
+    return true;
+  });
+}
+
+function fmtDate(iso,isoEnd){
+  if(!iso)return '—';
+  const [y,m,d]=iso.split('-').map(Number);
+  let s=`${d} ${MONTHS[m-1]}`;
+  if(isoEnd&&isoEnd!==iso){
+    const [,mE,dE]=isoEnd.split('-').map(Number);
+    if(mE===m)s=`${d}–${dE} ${MONTHS[m-1]}`;
+    else s=`${d} ${MONTHS[m-1]} – ${dE} ${MONTHS[mE-1]}`;
+  }
+  return s;
+}
+
+function fmtDateLong(iso,isoEnd){
+  if(!iso)return '—';
+  const [y,m,d]=iso.split('-').map(Number);
+  let s=`${d} de ${MONTHS_FULL[m-1].toLowerCase()} de ${y}`;
+  if(isoEnd&&isoEnd!==iso){
+    const [yE,mE,dE]=isoEnd.split('-').map(Number);
+    if(mE===m&&yE===y)s=`${d} al ${dE} de ${MONTHS_FULL[m-1].toLowerCase()} de ${y}`;
+    else s=`${d} de ${MONTHS_FULL[m-1].toLowerCase()} al ${dE} de ${MONTHS_FULL[mE-1].toLowerCase()} de ${yE}`;
+  }
+  return s;
+}
+
+function buildInstructionsText(){
+  const lines=[];
+  lines.push('Hola,');
+  lines.push('');
+  lines.push('Por favor, crea los siguientes eventos en Google Calendar con los invitados que se indican. Para cada evento usa "Crear evento", agrega a los invitados por correo, y al guardar Google enviara las invitaciones automaticamente.');
+  lines.push('');
+  lines.push('========================================');
+  lines.push('');
+  let evCount=0;
+  sortEvents(events).forEach(ev=>{
+    const pendientes=(ev.participants||[]).filter(p=>p.email&&p.email.trim()&&!p.invited);
+    if(pendientes.length===0)return;
+    evCount++;
+    lines.push(`EVENTO ${evCount}: ${ev.name}`);
+    lines.push(`  - Fecha: ${fmtDateLong(ev.date,ev.dateEnd)}`);
+    const loc=[ev.location,ev.region,ev.country].filter(Boolean).join(', ');
+    lines.push(`  - Lugar: ${loc}`);
+    lines.push(`  - Tipo: ${ev.type}`);
+    lines.push(`  - Prioridad: ${ev.priority}`);
+    if(ev.url)lines.push(`  - Mas info: ${ev.url}`);
+    if(ev.notes)lines.push(`  - Notas: ${ev.notes}`);
+    lines.push(`  - Invitar a:`);
+    pendientes.forEach(p=>lines.push(`     * ${p.name} <${p.email}>`));
+    lines.push('');
+  });
+  lines.push('========================================');
+  lines.push('');
+  lines.push(`Total: ${evCount} evento(s) por crear.`);
+  lines.push('');
+  lines.push('Gracias.');
+  return lines.join('\n');
+}
+
+function openInstructionsModal(){
+  const {count,eventsWithPending}=countPending();
+  if(count===0){alert('No hay invitaciones pendientes.');return;}
+  const text=buildInstructionsText();
+  document.getElementById('instructionsText').value=text;
+  document.getElementById('instructionsCount').textContent=`${count} invitacion${count===1?'':'es'} en ${eventsWithPending} evento${eventsWithPending===1?'':'s'}`;
+  document.getElementById('instructionsTo').value='';
+  document.getElementById('instructionsSubject').value=`Crear eventos en Google Calendar - Skillnest (${eventsWithPending} evento${eventsWithPending===1?'':'s'})`;
+  document.getElementById('instructionsModal').classList.add('active');
+}
+
+function closeInstructionsModal(){document.getElementById('instructionsModal').classList.remove('active');}
+
+async function sendInstructionsByMail(){
+  const to=document.getElementById('instructionsTo').value.trim();
+  const subject=document.getElementById('instructionsSubject').value.trim();
+  const body=document.getElementById('instructionsText').value;
+  const url=`mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  if(url.length>2000){
+    if(!(await askConfirm('El correo es muy largo y puede no abrirse correctamente en tu cliente.\n\nSi falla, usa el botón "Copiar texto" y pégalo manualmente en un correo nuevo.\n\n¿Continuar igualmente?','Correo largo')))return;
+  }
+  window.location.href=url;
+  setTimeout(()=>askMarkInvited(),500);
+}
+
+async function copyInstructionsText(){
+  const text=document.getElementById('instructionsText').value;
+  try{
+    await navigator.clipboard.writeText(text);
+    showToast('Texto copiado al portapapeles','success');
+    setTimeout(()=>askMarkInvited(),500);
+  }catch(e){
+    const ta=document.getElementById('instructionsText');
+    ta.select();
+    document.execCommand('copy');
+    showToast('Texto seleccionado, usa Ctrl+C para copiar','success');
+  }
+}
+
+async function askMarkInvited(){
+  const {count}=countPending();
+  if(count===0)return;
+  if(await askConfirm(`¿Marcar a los ${count} participante(s) pendiente(s) como agendados?\n\nMarca SÍ después de haber enviado el correo correctamente. Si no, déjalos pendientes para enviar más tarde.`,'Marcar como agendados')){
+    const now=new Date().toISOString();
+    events.forEach(ev=>{
+      (ev.participants||[]).forEach(p=>{
+        if(p.email&&p.email.trim()&&!p.invited){p.invited=true;p.invitedAt=now;}
+      });
+    });
+    await saveEvents();
+    closeInstructionsModal();
+    render();
+    showToast(`${count} participante(s) marcados como agendados`,'success');
+  }
+}
+
+function renderPendingBanner(){
+  const banner=document.getElementById('pendingBanner');
+  const {count,eventsWithPending}=countPending();
+  if(count===0){banner.innerHTML='';return;}
+  banner.innerHTML=`<div class="pending-banner"><div class="info"><h3>📨 Tienes <strong>${count}</strong> invitación${count===1?'':'es'} pendiente${count===1?'':'s'}</h3><p>Distribuidas en ${eventsWithPending} evento${eventsWithPending===1?'':'s'}. Elige cómo procesarlas:</p></div><div class="banner-actions"><button id="emailInstructionsBtn" class="primary-action">✉️ Generar instrucciones por correo</button><button id="downloadPendingBtn" class="secondary-action">↓ Descargar .ics consolidado</button></div></div>`;
+  document.getElementById('downloadPendingBtn').addEventListener('click',downloadAllPending);
+  document.getElementById('emailInstructionsBtn').addEventListener('click',openInstructionsModal);
+}
+
+function renderStats(){
+  const f=getFilteredEvents();
+  const alta=f.filter(e=>e.priority==='Alta').length;
+  const chile=f.filter(e=>e.country==='Chile').length;
+  let pendInThis=0;
+  f.forEach(ev=>{pendInThis+=(ev.participants||[]).filter(p=>p.email&&p.email.trim()&&!p.invited).length;});
+  document.getElementById('statsRow').innerHTML=`
+    <div class="stat"><div class="stat-label">Eventos visibles</div><div class="stat-value">${f.length}</div></div>
+    <div class="stat"><div class="stat-label">Prioridad alta</div><div class="stat-value">${alta}</div></div>
+    <div class="stat"><div class="stat-label">En Chile</div><div class="stat-value">${chile}</div></div>
+    <div class="stat ${pendInThis>0?'alert':'success'}"><div class="stat-label">Invitaciones pendientes</div><div class="stat-value">${pendInThis}</div></div>`;
+}
+
+function updateRegionFilter(){
+  const sel=document.getElementById('filterRegion');
+  const cur=sel.value;
+  const chileEvs=events.filter(e=>e.country==='Chile');
+  const regs=[...new Set(chileEvs.map(e=>e.region).filter(Boolean))].sort();
+  sel.innerHTML='<option value="">Todas las regiones</option>'+regs.map(r=>`<option ${r===cur?'selected':''}>${escapeHtml(r)}</option>`).join('');
+}
+
+function renderParticipants(participants,idx){
+  const chips=(participants||[]).map((p,pi)=>{
+    const he=p.email&&p.email.trim();
+    const isInvited=p.invited&&he;
+    const btn=isInvited
+      ? `<button class="ics-btn" data-action="invite" data-event-idx="${idx}" data-part-idx="${pi}" title="Re-enviar invitación">⟳</button>`
+      : `<button class="ics-btn" data-action="invite" data-event-idx="${idx}" data-part-idx="${pi}" title="Descargar invitación .ics">📅</button>`;
+    return `<span class="participant-chip ${isInvited?'invited':''}" title="${isInvited?'Agendado/a el '+(p.invitedAt?new Date(p.invitedAt).toLocaleDateString('es-CL'):''):escapeHtml(p.email||'Sin correo')}"><span class="name">${escapeHtml(p.name)}</span>${he?`<span class="email">${escapeHtml(p.email)}</span>`:''}${isInvited?'<span class="check">✓</span>':''}${he?btn:''}<span class="remove" data-event-idx="${idx}" data-part-idx="${pi}" title="Quitar">×</span></span>`;
+  }).join('');
+  const hasPending=(participants||[]).some(p=>p.email&&p.email.trim()&&!p.invited);
+  return `<div class="participants-cell" data-idx="${idx}"><div class="participants-list">${chips}</div><div class="participants-actions"><button class="add-participant" data-action="add" data-idx="${idx}">+ agregar</button>${hasPending?`<button class="invite-pending-btn" data-action="invite-pending" data-idx="${idx}">📅 Invitar pendientes</button>`:''}</div></div>`;
+}
+
+function renderTable(){
+  const f=getFilteredEvents();
+  const tb=document.getElementById('tbody');
+  if(f.length===0){tb.innerHTML='<tr><td colspan="9" class="empty">No hay eventos que coincidan con los filtros.</td></tr>';return;}
+  tb.innerHTML=f.map(ev=>{
+    const ri=events.indexOf(ev);
+    const isChile=ev.country==='Chile';
+    const regionCell=isChile
+      ? `<select class="region-select" data-idx="${ri}" data-field="region">${['',...CHILE_REGIONS].map(r=>`<option value="${escapeHtml(r)}" ${ev.region===r?'selected':''}>${r||'— Sin región —'}</option>`).join('')}</select>`
+      : `<select class="region-select" disabled><option>No aplica</option></select>`;
+    return `<tr data-idx="${ri}"><td><strong>${fmtDate(ev.date,ev.dateEnd)}</strong></td><td><strong>${escapeHtml(ev.name)}</strong>${ev.url?`<br><a href="${ev.url}" target="_blank" rel="noopener" style="font-size:11px;color:var(--sk-blue-deep);text-decoration:none;font-weight:600">→ ${truncateUrl(ev.url)}</a>`:''}</td><td><span class="type-tag">${escapeHtml(ev.type)}</span></td><td><span class="country-flag">${countryCode(ev.country)}</span><span style="font-size:12px">${escapeHtml(ev.location)}</span></td><td>${regionCell}</td><td><select class="priority-select prio-select" data-idx="${ri}"><option ${ev.priority==='Alta'?'selected':''}>Alta</option><option ${ev.priority==='Media'?'selected':''}>Media</option><option ${ev.priority==='Baja'?'selected':''}>Baja</option></select></td><td>${renderParticipants(ev.participants,ri)}</td><td><span class="editable-cell" contenteditable="true" data-idx="${ri}" data-field="notes" style="font-size:12px;line-height:1.5">${escapeHtml(ev.notes||'')}</span></td><td><div class="row-actions"><button class="edit-btn" data-idx="${ri}" title="Editar evento completo">✎</button><button class="del-btn" data-idx="${ri}" title="Eliminar">×</button></div></td></tr>`;
+  }).join('');
+  bindTableEvents();
+}
+
+function bindTableEvents(){
+  const tb=document.getElementById('tbody');
+  tb.querySelectorAll('.prio-select').forEach(s=>s.addEventListener('change',async e=>{const i=parseInt(e.target.dataset.idx);events[i].priority=e.target.value;await saveEvents();render();showToast('Prioridad actualizada');}));
+  tb.querySelectorAll('.region-select:not(:disabled)').forEach(s=>s.addEventListener('change',async e=>{const i=parseInt(e.target.dataset.idx);events[i].region=e.target.value;await saveEvents();render();showToast('Región actualizada');}));
+  tb.querySelectorAll('.editable-cell').forEach(el=>el.addEventListener('blur',async e=>{const i=parseInt(e.target.dataset.idx);events[i][e.target.dataset.field]=e.target.textContent.trim();await saveEvents();showToast('Cambio guardado');}));
+  tb.querySelectorAll('.edit-btn').forEach(b=>b.addEventListener('click',e=>openModal(parseInt(e.currentTarget.dataset.idx))));
+  tb.querySelectorAll('.del-btn').forEach(b=>b.addEventListener('click',async e=>{const i=parseInt(e.currentTarget.dataset.idx);if(await askConfirm(`¿Eliminar el evento "${events[i].name}"?\n\nEsta acción no se puede deshacer.`,'Eliminar evento')){events.splice(i,1);await saveEvents();render();showToast('Evento eliminado');}}));
+  tb.querySelectorAll('[data-action="add"]').forEach(b=>b.addEventListener('click',e=>startAddParticipantInline(parseInt(e.currentTarget.dataset.idx),e.currentTarget)));
+  tb.querySelectorAll('[data-action="invite"]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();inviteParticipant(parseInt(e.currentTarget.dataset.eventIdx),parseInt(e.currentTarget.dataset.partIdx));}));
+  tb.querySelectorAll('[data-action="invite-pending"]').forEach(b=>b.addEventListener('click',e=>downloadEventPending(parseInt(e.currentTarget.dataset.idx))));
+  tb.querySelectorAll('.participant-chip .remove').forEach(el=>el.addEventListener('click',async e=>{e.stopPropagation();const ei=parseInt(e.target.dataset.eventIdx),pi=parseInt(e.target.dataset.partIdx);if(await askConfirm(`¿Quitar a ${events[ei].participants[pi].name} de este evento?`,'Quitar participante')){events[ei].participants.splice(pi,1);await saveEvents();render();showToast('Participante removido del evento');}}));
+}
+
+function startAddParticipantInline(idx,btn){
+  const cell=btn.closest('.participants-cell');
+  const actions=btn.parentNode;
+  const form=document.createElement('div');
+  form.className='participant-form-inline';
+  form.innerHTML=`<div class="autocomplete-wrap"><input type="text" class="p-name" placeholder="Nombre (escribe para buscar)" autocomplete="off"></div><div class="autocomplete-wrap"><input type="email" class="p-email" placeholder="correo@empresa.com" autocomplete="off"></div><div class="btns"><button class="cancel" type="button">Cancelar</button><button class="save" type="button">Agregar</button></div>`;
+  actions.style.display='none';
+  cell.insertBefore(form,actions);
+  const ni=form.querySelector('.p-name'),ei=form.querySelector('.p-email');
+  attachAutocomplete(ni,p=>{ni.value=p.name;ei.value=p.email;});
+  attachAutocomplete(ei,p=>{ni.value=p.name;ei.value=p.email;});
+  ni.focus();
+  const cancel=()=>{form.remove();actions.style.display='';};
+  const save=async()=>{
+    const n=ni.value.trim(),em=ei.value.trim();
+    if(!n){ni.classList.add('invalid');ni.focus();return;}
+    if(em&&!isValidEmail(em)){ei.classList.add('invalid');ei.focus();return;}
+    if(!events[idx].participants)events[idx].participants=[];
+    events[idx].participants.push({name:n,email:em,invited:false,invitedAt:null});
+    await upsertPerson(n,em);
+    await saveEvents();
+    render();
+    showToast(em?`${n} agregado/a (queda pendiente de agendar)`:`${n} agregado/a`);
+  };
+  form.querySelector('.save').addEventListener('click',save);
+  form.querySelector('.cancel').addEventListener('click',cancel);
+}
+
+function isValidEmail(em){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em);}
+
+function renderTimeline(){
+  const f=getFilteredEvents();
+  const tl=document.getElementById('timeline');
+  if(f.length===0){tl.innerHTML='<div class="empty">No hay eventos para mostrar en la línea de tiempo.</div>';return;}
+  const groups={};
+  f.forEach(ev=>{
+    if(!ev.date)return;
+    const [y,m]=ev.date.split('-').map(Number);
+    const k=`${y}-${String(m).padStart(2,'0')}`;
+    if(!groups[k])groups[k]={year:y,month:m,events:[]};
+    groups[k].events.push(ev);
+  });
+  const sk=Object.keys(groups).sort();
+  tl.innerHTML=sk.map(k=>{
+    const g=groups[k];
+    return `<div class="month-block"><div class="month-header">${MONTHS_FULL[g.month-1]} <span class="year">${g.year}</span></div><div class="month-count">${g.events.length} evento${g.events.length!==1?'s':''}</div>${g.events.map(ev=>{
+      const [,,d]=ev.date.split('-');
+      const day=parseInt(d);
+      const pa=(ev.participants||[]);
+      const loc=[ev.location,ev.region,ev.country].filter(Boolean).join(' · ');
+      return `<div class="event-card" data-prio="${ev.priority.toLowerCase()}"><div class="event-date"><div class="day">${day}</div><div class="month">${MONTHS[g.month-1]}</div></div><div class="event-body"><h3>${escapeHtml(ev.name)}</h3><div class="event-meta"><span>📍 ${escapeHtml(loc)}</span><span>🏷️ ${escapeHtml(ev.type)}</span>${ev.url?`<span>🔗 <a href="${ev.url}" target="_blank" rel="noopener" style="color:var(--sk-blue-deep)">link</a></span>`:''}</div>${ev.notes?`<div class="event-notes">"${escapeHtml(ev.notes)}"</div>`:''}${pa.length>0?`<div class="event-participants"><span class="label">Asisten:</span>${pa.map(p=>`<span class="participant-chip ${p.invited?'invited':''}"><span class="name">${escapeHtml(p.name)}</span>${p.email?`<span class="email">${escapeHtml(p.email)}</span>`:''}${p.invited?'<span class="check">✓</span>':''}</span>`).join('')}</div>`:''}</div><span class="event-prio-badge priority-badge ${ev.priority.toLowerCase()}">${ev.priority}</span></div>`;
+    }).join('')}</div>`;
+  }).join('');
+}
+
+function getPersonInitials(name){return (name||'?').split(/\s+/).map(p=>p[0]).filter(Boolean).slice(0,2).join('').toUpperCase();}
+function countPersonEvents(em){if(!em)return 0;const E=em.toLowerCase();return events.filter(ev=>(ev.participants||[]).some(p=>(p.email||'').toLowerCase()===E)).length;}
+
+function renderDirectory(){
+  const s=document.getElementById('directorySearch').value.toLowerCase().trim();
+  const f=s?people.filter(p=>p.name.toLowerCase().includes(s)||p.email.toLowerCase().includes(s)):people;
+  document.getElementById('directoryCount').textContent=people.length;
+  const c=document.getElementById('directoryContent');
+  if(f.length===0){
+    c.innerHTML=`<div class="directory-empty"><div class="icon">👥</div><p style="font-size:15px;font-weight:600;color:var(--sk-black)">${people.length===0?'Aún no hay personas guardadas':'No hay coincidencias'}</p><p style="font-size:12px">${people.length===0?'Al agregar participantes a los eventos con su correo, quedarán guardados aquí.':'Prueba con otro término de búsqueda.'}</p></div>`;
+    return;
+  }
+  const sorted=[...f].sort((a,b)=>a.name.localeCompare(b.name));
+  c.innerHTML=`<div class="directory-grid">${sorted.map(p=>{
+    const ri=people.indexOf(p);
+    const ec=countPersonEvents(p.email);
+    return `<div class="person-card"><div class="person-header"><div class="person-avatar">${getPersonInitials(p.name)}</div><div><div class="person-name">${escapeHtml(p.name)}</div><div class="person-email">${escapeHtml(p.email)}</div></div></div><div class="person-stats">En <strong>${ec}</strong> evento${ec!==1?'s':''}</div><div class="person-actions"><button data-action="edit-person" data-idx="${ri}">Editar</button><button class="danger" data-action="del-person" data-idx="${ri}">Eliminar</button></div></div>`;
+  }).join('')}</div>`;
+  c.querySelectorAll('[data-action="edit-person"]').forEach(b=>b.addEventListener('click',e=>openPersonModal(parseInt(e.currentTarget.dataset.idx))));
+  c.querySelectorAll('[data-action="del-person"]').forEach(b=>b.addEventListener('click',async e=>{
+    const i=parseInt(e.currentTarget.dataset.idx),p=people[i],ec=countPersonEvents(p.email);
+    const msg=ec>0?`${p.name} está en ${ec} evento(s). Al eliminarla del directorio NO se quitará de los eventos, solo dejará de aparecer como sugerencia.\n\n¿Continuar?`:`¿Eliminar a ${p.name} del directorio?`;
+    if(await askConfirm(msg,'Eliminar del directorio')){people.splice(i,1);await savePeople();renderDirectory();showToast('Persona eliminada del directorio');}
+  }));
+}
+
+function render(){
+  renderPendingBanner();
+  renderStats();
+  renderTable();
+  renderTimeline();
+  renderDirectory();
+  updateTypeFilter();
+  updateRegionFilter();
+}
+
+function updateTypeFilter(){
+  const sel=document.getElementById('filterType');
+  const cur=sel.value;
+  const types=[...new Set(events.map(e=>e.type))].sort();
+  sel.innerHTML='<option value="">Todos los tipos</option>'+types.map(t=>`<option ${t===cur?'selected':''}>${escapeHtml(t)}</option>`).join('');
+}
+
+function escapeHtml(str){if(str==null)return '';return String(str).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function truncateUrl(url){try{const u=new URL(url);return u.hostname.replace('www.','');}catch{return url.slice(0,30);}}
+function countryCode(c){const map={'Chile':'CL','Brasil':'BR','Perú':'PE','Argentina':'AR','Colombia':'CO','México':'MX','El Salvador':'SV','LATAM':'LATAM','Internacional':'INT'};return map[c]||c;}
+function showToast(msg,kind){const t=document.getElementById('toast');t.textContent=msg;t.className='toast'+(kind==='success'?' success':'');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600);}
+
+function renderModalParticipants(){
+  const wrap=document.getElementById('participantsBuilder');
+  wrap.innerHTML=modalParticipants.map((p,i)=>`<div class="participant-row" data-i="${i}"><div class="autocomplete-wrap"><input type="text" class="m-name" placeholder="Nombre" value="${escapeHtml(p.name||'')}" autocomplete="off"></div><div class="autocomplete-wrap"><input type="email" class="m-email" placeholder="correo@empresa.com" value="${escapeHtml(p.email||'')}" autocomplete="off"></div><button data-remove="${i}" title="Quitar" type="button">×</button></div>`).join('')+`<button class="add-row-btn" id="addRowBtn" type="button">+ Agregar participante</button>`;
+  wrap.querySelectorAll('.participant-row').forEach(row=>{
+    const i=parseInt(row.dataset.i);
+    const ni=row.querySelector('.m-name'),ei=row.querySelector('.m-email');
+    attachAutocomplete(ni,p=>{ni.value=p.name;ei.value=p.email;modalParticipants[i].name=p.name;modalParticipants[i].email=p.email;});
+    attachAutocomplete(ei,p=>{ni.value=p.name;ei.value=p.email;modalParticipants[i].name=p.name;modalParticipants[i].email=p.email;});
+    ni.addEventListener('input',e=>{modalParticipants[i].name=e.target.value;});
+    ei.addEventListener('input',e=>{modalParticipants[i].email=e.target.value;e.target.classList.remove('invalid');});
+  });
+  wrap.querySelectorAll('[data-remove]').forEach(b=>b.addEventListener('click',e=>{const i=parseInt(e.currentTarget.dataset.remove);modalParticipants.splice(i,1);renderModalParticipants();}));
+  wrap.querySelector('#addRowBtn').addEventListener('click',()=>{modalParticipants.push({name:'',email:''});renderModalParticipants();setTimeout(()=>{const ins=wrap.querySelectorAll('.m-name');if(ins.length)ins[ins.length-1].focus();},30);});
+}
+
+function populateRegionSelect(currentVal){
+  const sel=document.getElementById('f_region');
+  sel.innerHTML='<option value="">— Sin región —</option>'+CHILE_REGIONS.map(r=>`<option value="${escapeHtml(r)}" ${r===currentVal?'selected':''}>${r}</option>`).join('');
+}
+
+function toggleRegionField(){
+  const country=document.getElementById('f_country').value;
+  const field=document.getElementById('f_region_field');
+  if(country==='Chile')field.style.display='';
+  else field.style.display='none';
+}
+
+function openModal(idx){
+  editingIndex=idx;
+  document.getElementById('modalTitle').textContent=idx===null?'Nuevo evento':'Editar evento';
+  const ev=idx===null?{}:events[idx];
+  document.getElementById('f_date').value=ev.date||'';
+  document.getElementById('f_dateEnd').value=ev.dateEnd||'';
+  document.getElementById('f_name').value=ev.name||'';
+  document.getElementById('f_type').value=ev.type||'Tecnología / IA';
+  document.getElementById('f_location').value=ev.location||'';
+  document.getElementById('f_country').value=ev.country||'Chile';
+  populateRegionSelect(ev.region||'');
+  toggleRegionField();
+  document.getElementById('f_priority').value=ev.priority||'Media';
+  document.getElementById('f_notes').value=ev.notes||'';
+  document.getElementById('f_url').value=ev.url||'';
+  modalParticipants=(ev.participants||[]).map(p=>({name:p.name||'',email:p.email||''}));
+  if(modalParticipants.length===0)modalParticipants.push({name:'',email:''});
+  renderModalParticipants();
+  document.getElementById('modal').classList.add('active');
+}
+
+function closeModal(){document.getElementById('modal').classList.remove('active');editingIndex=null;modalParticipants=[];}
+
+async function saveModal(){
+  const builder=document.getElementById('participantsBuilder');
+  let invalidEmail=false;
+  builder.querySelectorAll('.m-email').forEach(inp=>{
+    const v=inp.value.trim();
+    if(v&&!isValidEmail(v)){inp.classList.add('invalid');invalidEmail=true;}
+  });
+  if(invalidEmail){alert('Hay correos con formato inválido. Revísalos antes de guardar.');return;}
+
+  // Preservar el estado invited de participantes existentes
+  const existingParts=editingIndex!==null?(events[editingIndex].participants||[]):[];
+  const cleanedParticipants=modalParticipants
+    .map(p=>({name:(p.name||'').trim(),email:(p.email||'').trim()}))
+    .filter(p=>p.name)
+    .map(p=>{
+      // Buscar si existía previamente (por correo) para mantener estado de invitado
+      const prev=p.email?existingParts.find(ep=>(ep.email||'').toLowerCase()===p.email.toLowerCase()):null;
+      return {name:p.name,email:p.email,invited:prev?!!prev.invited:false,invitedAt:prev?prev.invitedAt:null};
+    });
+
+  const country=document.getElementById('f_country').value;
+  const ev={
+    date:document.getElementById('f_date').value,
+    dateEnd:document.getElementById('f_dateEnd').value,
+    name:document.getElementById('f_name').value.trim(),
+    type:document.getElementById('f_type').value,
+    location:document.getElementById('f_location').value.trim(),
+    country:country,
+    region:country==='Chile'?document.getElementById('f_region').value:'',
+    priority:document.getElementById('f_priority').value,
+    participants:cleanedParticipants,
+    notes:document.getElementById('f_notes').value.trim(),
+    url:document.getElementById('f_url').value.trim()
+  };
+  if(!ev.name||!ev.date){alert('El nombre del evento y la fecha son obligatorios.');return;}
+  if(editingIndex===null){events.push(ev);showToast('Evento agregado');}
+  else{events[editingIndex]=ev;showToast('Evento actualizado');}
+  for(const p of cleanedParticipants){if(p.email)await upsertPerson(p.name,p.email);}
+  await saveEvents();
+  closeModal();
+  render();
+}
+
+function openPersonModal(idx){
+  editingPersonIndex=idx;
+  document.getElementById('personModalTitle').textContent=idx===null?'Nueva persona':'Editar persona';
+  const p=idx===null?{name:'',email:''}:people[idx];
+  document.getElementById('p_name').value=p.name||'';
+  document.getElementById('p_email').value=p.email||'';
+  document.getElementById('personModal').classList.add('active');
+  setTimeout(()=>document.getElementById('p_name').focus(),50);
+}
+function closePersonModal(){document.getElementById('personModal').classList.remove('active');editingPersonIndex=null;}
+
+async function savePersonModal(){
+  const name=document.getElementById('p_name').value.trim();
+  const email=document.getElementById('p_email').value.trim();
+  if(!name){alert('El nombre es obligatorio.');return;}
+  if(!email||!isValidEmail(email)){alert('El correo es obligatorio y debe tener formato válido.');return;}
+  const existingIdx=people.findIndex(p=>p.email.toLowerCase()===email.toLowerCase()&&(editingPersonIndex===null||people.indexOf(p)!==editingPersonIndex));
+  if(editingPersonIndex===null){
+    if(existingIdx!==-1){alert('Ya existe una persona con ese correo.');return;}
+    people.push({name,email});
+    showToast('Persona agregada al directorio');
+  }else{
+    const oldEmail=people[editingPersonIndex].email.toLowerCase();
+    people[editingPersonIndex]={name,email};
+    events.forEach(ev=>(ev.participants||[]).forEach(p=>{
+      if((p.email||'').toLowerCase()===oldEmail){p.email=email;p.name=name;}
+    }));
+    await saveEvents();
+    showToast('Persona actualizada');
+  }
+  await savePeople();
+  closePersonModal();
+  render();
+}
+
+function exportCSV(){
+  const header=['Fecha inicio','Fecha fin','Evento','Tipo','Ubicación','Región','País','Prioridad','Participantes','Correos','Estado agendamiento','Comentarios','URL'];
+  const rows=sortEvents(events).map(e=>[
+    e.date,e.dateEnd||'',e.name,e.type,e.location,e.region||'',e.country,e.priority,
+    (e.participants||[]).map(p=>p.name).join(' | '),
+    (e.participants||[]).filter(p=>p.email).map(p=>p.email).join(' | '),
+    (e.participants||[]).filter(p=>p.email).map(p=>p.invited?`${p.name}: agendado`:`${p.name}: pendiente`).join(' | '),
+    e.notes||'',e.url||''
+  ]);
+  const csv=[header,...rows].map(r=>r.map(c=>{const s=String(c??'');return /[",\n;]/.test(s)?`"${s.replace(/"/g,'""')}"`:s;}).join(';')).join('\n');
+  downloadBlob('\uFEFF'+csv,`skillnest_calendario_${new Date().toISOString().split('T')[0]}.csv`,'text/csv;charset=utf-8');
+  showToast('CSV descargado');
+}
+
+document.querySelectorAll('.tab').forEach(t=>{
+  t.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+    const tg=t.dataset.tab;
+    document.getElementById('tableSection').classList.toggle('active',tg==='table');
+    document.getElementById('timelineSection').classList.toggle('active',tg==='timeline');
+    document.getElementById('directorySection').classList.toggle('active',tg==='directory');
+  });
+});
+
+document.getElementById('addBtn').addEventListener('click',()=>openModal(null));
+document.getElementById('cancelBtn').addEventListener('click',closeModal);
+document.getElementById('saveBtn').addEventListener('click',saveModal);
+document.getElementById('exportBtn').addEventListener('click',exportCSV);
+document.getElementById('syncBtn').addEventListener('click',async()=>{
+  const ok=await syncFromSheets();
+  if(ok){render();showToast('Sincronizado con Google Sheets','success');}
+  else{showToast('Error al sincronizar. Revisa la consola.','error');}
+});
+document.getElementById('resetBtn').addEventListener('click',async()=>{
+  if(await askConfirm('Esto reemplazará todos los eventos con la base original.\n\nLas personas guardadas en "Mi equipo" se mantienen.\n\n¿Continuar?','Restaurar base')){
+    events=JSON.parse(JSON.stringify(BASE_EVENTS));
+    events.forEach(e=>e.participants.forEach(p=>{p.invited=false;p.invitedAt=null;}));
+    await saveEvents();
+    render();
+    showToast('Base de eventos restaurada');
+  }
+});
+document.getElementById('f_country').addEventListener('change',toggleRegionField);
+document.getElementById('addPersonBtn').addEventListener('click',()=>openPersonModal(null));
+document.getElementById('personCancelBtn').addEventListener('click',closePersonModal);
+document.getElementById('personSaveBtn').addEventListener('click',savePersonModal);
+document.getElementById('directorySearch').addEventListener('input',renderDirectory);
+['filterCountry','filterRegion','filterType','filterPriority','search'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
+document.getElementById('personModal').addEventListener('click',e=>{if(e.target.id==='personModal')closePersonModal();});
+document.getElementById('instructionsModal').addEventListener('click',e=>{if(e.target.id==='instructionsModal')closeInstructionsModal();});
+document.getElementById('instructionsCloseBtn').addEventListener('click',closeInstructionsModal);
+document.getElementById('copyInstructionsBtn').addEventListener('click',copyInstructionsText);
+document.getElementById('sendInstructionsBtn').addEventListener('click',sendInstructionsByMail);
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    if(document.getElementById('modal').classList.contains('active'))closeModal();
+    if(document.getElementById('personModal').classList.contains('active'))closePersonModal();
+    if(document.getElementById('instructionsModal').classList.contains('active'))closeInstructionsModal();
+  }
+});
+
+(async function init(){await loadAll();render();})();
+</script></body></html>
